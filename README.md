@@ -1,12 +1,5 @@
 # Putting the Object Back into Video Object Segmentation
-
-![titlecard](https://imgur.com/6K7BgZ7.png)
-
-[Ho Kei Cheng](https://hkchengrex.github.io/), [Seoung Wug Oh](https://sites.google.com/view/seoungwugoh/), [Brian Price](https://www.brianpricephd.com/), [Joon-Young Lee](https://joonyoung-cv.github.io/), [Alexander Schwing](https://www.alexander-schwing.de/)
-
-University of Illinois Urbana-Champaign and Adobe
-
-[[arXiV]](https://arxiv.org/abs/2310.12982) [[PDF]](https://arxiv.org/pdf/2310.12982.pdf) [![Replicate](https://replicate.com/caiqueasc/propaint-down-upscale/badge)](https://replicate.com/caiqueasc/propaint-down-upscale)
+[![Replicate](https://replicate.com/caiqueasc/propaint-down-upscale/badge)](https://replicate.com/caiqueasc/propaint-down-upscale)
 
 ## Highlight
 
